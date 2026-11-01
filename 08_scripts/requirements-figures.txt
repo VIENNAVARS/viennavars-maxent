@@ -1,0 +1,6 @@
+# Requirements for 07_figures/compose_figure5.py and 07_figures/compose_figure6.py
+# Tested with Pillow 13.0.0, ReportLab 5.1.0, and pypdf 6.21.4 (Python 3.12).
+# compose_figure6.py requires Pillow>=9.1.0 for Image.Resampling.
+Pillow>=9.1.0,<=13.0.0
+reportlab>=4.0.0,<=5.1.0
+pypdf>=4.0.0,<=6.21.4

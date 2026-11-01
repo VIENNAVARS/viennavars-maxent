@@ -1,0 +1,154 @@
+{
+  "original_comparison_date": "2026-10-12",
+  "rechecked_on": "2026-10-23",
+  "shared_prepared_inputs": true,
+  "scope": "Original GUI execution reproduced the same prepared-input model; source preparation was not independently reproduced.",
+  "files": [
+    {
+      "file": "maxentResults.csv",
+      "sha256": "3975ef51f8580ea7d67e2b2af071a6972b077cab3c4393e688e11ffc39772667",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult.lambdas",
+      "sha256": "a172f3de199baad00951b3378a9c660ce73ee67eefeba38b2679f091efe32f4f",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult.csv",
+      "sha256": "c3d506e69e8476928e2bb4b4b9e1b34791b0a2b1a4876a438fa034ecc7d56086",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_samplePredictions.csv",
+      "sha256": "65d1d72b86821c4863b3d8ac731cf0f2e9199621bcd430b2c1d33554445502ff",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_backgroundPredictions.csv",
+      "sha256": "727ebba5928b414cd347c986a7455148fb94a5d52536f2a1d2b83abef58e9852",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_sampleAverages.csv",
+      "sha256": "cb5842df51abca78d206c22241bf948300435c25d1791289deebde0b7ba28cc4",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_omission.csv",
+      "sha256": "4a001a95371e606f2ed510e97ed8a070f8ed7489ecbc16466629728a6c28c098",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_projection_layers_025.asc",
+      "sha256": "e0ec62c072acdf70390289c7b7098d9f26110aea0e067ffe70a18a54adf018a1",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_projection_layers_025_clamping.asc",
+      "sha256": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_projection_layers_025_novel.asc",
+      "sha256": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "late_subadult_projection_layers_025_novel_limiting.asc",
+      "sha256": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_adult.dat",
+      "sha256": "8c0b0ea9d94d6cc5cb4efbe29dbcc5b848961435d41f37e4aa0fdebeb44ab306",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_adult_only.dat",
+      "sha256": "02364c4004394f518588df9c809ff8c257b56713a7775ed96e3f4b6a8dd8eb8c",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_female.dat",
+      "sha256": "7fe58bcfd90479b4a72ccaabef52ee9e9a248dd4eeb0b99c315c08703c46d5cd",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_female_only.dat",
+      "sha256": "8fafc7fa8853444be87a7af376b26e38871ce165bac99c0eb82d0c41c0d898e1",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_male.dat",
+      "sha256": "426c85c210116f7e5ab7b09995434172043aeae8c51c922c3b9ee118a5e5e15b",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_male_only.dat",
+      "sha256": "cd43226ca1768fe699ffa8f49f95cb6c5980c0e918a1f4cc6ed0ad1471901060",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_other_late_grave.dat",
+      "sha256": "11f02228e491e35ab17074d3439bf38158f161c96b4f55c0c86c6d009ef2c4c4",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_other_late_grave_only.dat",
+      "sha256": "4350525fd94ce12f19e21e93649680c12d432a4d1ecfd626f56cedb0d3dbfe84",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_sarcophagus.dat",
+      "sha256": "291984d1b1bcf1e3ef4342db01d2dee68a81b3bd23edb6a84a9d87c13f968ec2",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_sarcophagus_only.dat",
+      "sha256": "558b06dfdb863e4a2e1979cd5ea9ff294a3922a550c393a41d37187a86e25b59",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_status_higher.dat",
+      "sha256": "387adf36ab892538fd76994ebafb1fda363d14cd99000439a994a09044429644",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_status_higher_only.dat",
+      "sha256": "b28c18c6402c9fb6b477d5adeb41086d2149bce569731afa28430e43f12103b1",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_status_lower.dat",
+      "sha256": "22cae240c5523190f649ff5862142f2b33e807ec61ca5047180bf606997cb8ea",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_status_lower_only.dat",
+      "sha256": "ef254d416495cedc080b4413daa2bc69f75becd3646da0a05c3d622856200bf7",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_weapons.dat",
+      "sha256": "32402bfc748e227503e8d09fa752f357e75b0648301de3a53a9ba96b8652da42",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_distance_weapons_only.dat",
+      "sha256": "cc28e83997a6bdce2aae748bb71b2e4d0b9f19735dc12d519b28b565c8d1dcd6",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_local_depth_idw.dat",
+      "sha256": "9bd3aa3406c2ebeace5807f364816e37f9ea3c1af562b4cc4056a88b8f1982aa",
+      "both_original_files_identical": true
+    },
+    {
+      "file": "plots/late_subadult_local_depth_idw_only.dat",
+      "sha256": "c8850fdf6c059f5ece593432e993912c94546bda135adc1f08cfd8574906613c",
+      "both_original_files_identical": true
+    }
+  ],
+  "coordinate_note": "Hashes document historical originals. Coordinate-bearing native CSV files themselves are not distributed."
+}

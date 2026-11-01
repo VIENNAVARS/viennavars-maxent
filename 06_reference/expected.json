@@ -1,0 +1,95 @@
+{
+  "coefficient_sha256": "a172f3de199baad00951b3378a9c660ce73ee67eefeba38b2679f091efe32f4f",
+  "rasters": {
+    "native_raw": "e0ec62c072acdf70390289c7b7098d9f26110aea0e067ffe70a18a54adf018a1",
+    "native_clamping": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+    "native_mess": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+    "native_mess_limiting": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a",
+    "map_raw": "cd219658747568f3949fb5a13d2a6033ed223e64b8bbeb2409f805d94541cc58",
+    "map_clamping": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+    "map_mess": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+    "map_mess_limiting": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a"
+  },
+  "final_candidate": {
+    "feature_class": "LQ",
+    "mean_selection_metric": 0.5050214159737969,
+    "regularization_multiplier": 2.0,
+    "selection_design": "separate five-fold full-data candidate selection",
+    "selection_metric": "roc_auc"
+  },
+  "outer_candidates": [
+    {
+      "outer_fold": "0",
+      "candidate_id": "L_rm1",
+      "feature_class": "L",
+      "regularization_multiplier": "1.0",
+      "selection_metric": "roc_auc",
+      "mean_inner_selection_metric": "0.5430776014109348"
+    },
+    {
+      "outer_fold": "1",
+      "candidate_id": "LQ_rm5",
+      "feature_class": "LQ",
+      "regularization_multiplier": "5.0",
+      "selection_metric": "roc_auc",
+      "mean_inner_selection_metric": "0.4632716049382716"
+    },
+    {
+      "outer_fold": "2",
+      "candidate_id": "LQ_rm5",
+      "feature_class": "LQ",
+      "regularization_multiplier": "5.0",
+      "selection_metric": "roc_auc",
+      "mean_inner_selection_metric": "0.4546485260770975"
+    },
+    {
+      "outer_fold": "3",
+      "candidate_id": "LQ_rm5",
+      "feature_class": "LQ",
+      "regularization_multiplier": "5.0",
+      "selection_metric": "roc_auc",
+      "mean_inner_selection_metric": "0.47685185185185186"
+    },
+    {
+      "outer_fold": "4",
+      "candidate_id": "LQ_rm5",
+      "feature_class": "LQ",
+      "regularization_multiplier": "5.0",
+      "selection_metric": "roc_auc",
+      "mean_inner_selection_metric": "0.6316609977324263"
+    }
+  ],
+  "cross_validation_summary": {
+    "aggregation_note": "Fold metrics are summarized across folds; raw scores are not pooled across separately fitted models.",
+    "folds": 5,
+    "mean_outer_average_precision": 0.41637050943926024,
+    "mean_outer_roc_auc": 0.48822877299067774,
+    "metric_provenance": "derived_by_validation_script from identical held-out target/comparison units",
+    "sd_outer_average_precision": 0.13741661475374078,
+    "sd_outer_roc_auc": 0.045337101247061105
+  },
+  "point_prediction_values_sha256": {
+    "late_subadult_backgroundPredictions.csv": "507ee5a3fd4acb100a0757b892b7fb8ab409aed00827fca2ff278fa6df2e0b53",
+    "late_subadult_samplePredictions.csv": "37b5769dfc03e4b0f9e41e4c72107842c2c1d7fddcc1af90d10a7e7e8e862517"
+  },
+  "response_curve_sha256": {
+    "late_subadult_distance_adult.dat": "8c0b0ea9d94d6cc5cb4efbe29dbcc5b848961435d41f37e4aa0fdebeb44ab306",
+    "late_subadult_distance_adult_only.dat": "02364c4004394f518588df9c809ff8c257b56713a7775ed96e3f4b6a8dd8eb8c",
+    "late_subadult_distance_female.dat": "7fe58bcfd90479b4a72ccaabef52ee9e9a248dd4eeb0b99c315c08703c46d5cd",
+    "late_subadult_distance_female_only.dat": "8fafc7fa8853444be87a7af376b26e38871ce165bac99c0eb82d0c41c0d898e1",
+    "late_subadult_distance_male.dat": "426c85c210116f7e5ab7b09995434172043aeae8c51c922c3b9ee118a5e5e15b",
+    "late_subadult_distance_male_only.dat": "cd43226ca1768fe699ffa8f49f95cb6c5980c0e918a1f4cc6ed0ad1471901060",
+    "late_subadult_distance_other_late_grave.dat": "11f02228e491e35ab17074d3439bf38158f161c96b4f55c0c86c6d009ef2c4c4",
+    "late_subadult_distance_other_late_grave_only.dat": "4350525fd94ce12f19e21e93649680c12d432a4d1ecfd626f56cedb0d3dbfe84",
+    "late_subadult_distance_sarcophagus.dat": "291984d1b1bcf1e3ef4342db01d2dee68a81b3bd23edb6a84a9d87c13f968ec2",
+    "late_subadult_distance_sarcophagus_only.dat": "558b06dfdb863e4a2e1979cd5ea9ff294a3922a550c393a41d37187a86e25b59",
+    "late_subadult_distance_status_higher.dat": "387adf36ab892538fd76994ebafb1fda363d14cd99000439a994a09044429644",
+    "late_subadult_distance_status_higher_only.dat": "b28c18c6402c9fb6b477d5adeb41086d2149bce569731afa28430e43f12103b1",
+    "late_subadult_distance_status_lower.dat": "22cae240c5523190f649ff5862142f2b33e807ec61ca5047180bf606997cb8ea",
+    "late_subadult_distance_status_lower_only.dat": "ef254d416495cedc080b4413daa2bc69f75becd3646da0a05c3d622856200bf7",
+    "late_subadult_distance_weapons.dat": "32402bfc748e227503e8d09fa752f357e75b0648301de3a53a9ba96b8652da42",
+    "late_subadult_distance_weapons_only.dat": "cc28e83997a6bdce2aae748bb71b2e4d0b9f19735dc12d519b28b565c8d1dcd6",
+    "late_subadult_local_depth_idw.dat": "9bd3aa3406c2ebeace5807f364816e37f9ea3c1af562b4cc4056a88b8f1982aa",
+    "late_subadult_local_depth_idw_only.dat": "c8850fdf6c059f5ece593432e993912c94546bda135adc1f08cfd8574906613c"
+  }
+}

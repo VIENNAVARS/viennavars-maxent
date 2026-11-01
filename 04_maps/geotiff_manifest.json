@@ -1,0 +1,64 @@
+{
+  "created_on": "2026-10-24",
+  "source_projection": "Map projection of the final LQ/RM2 model; extrapolate=true, doclamp=true",
+  "crs": "EPSG:31256",
+  "cell_size_metres": 0.25,
+  "width": 376,
+  "height": 518,
+  "nodata": -9999,
+  "extent": "Full rectangular projection domain, without grave or cemetery geometries, point symbols, basemap or display mask.",
+  "conversion": "Native ASCII decimal values read as Float64; lossless DEFLATE GeoTIFF; limiting codes stored exactly as Int16. No resampling, interpolation, clipping or reprojection.",
+  "maps": [
+    {
+      "file": "subadult_raw.tif",
+      "role": "map_raw",
+      "meaning": "Relative Raw projection; extrapolate=true and doclamp=true; not an occurrence probability.",
+      "data_type": "float64",
+      "cells": 194768,
+      "minimum": 0.00315188,
+      "maximum": 0.0126356,
+      "sha256": "9dfcd6753fcf024eaf497863970a0c203e048917fec44ffce0b237cfaecbd13c",
+      "source_ascii_sha256": "cd219658747568f3949fb5a13d2a6033ed223e64b8bbeb2409f805d94541cc58",
+      "all_cell_values_identical_to_native_ascii": true
+    },
+    {
+      "file": "subadult_raw_clamping.tif",
+      "role": "map_clamping",
+      "meaning": "Absolute difference between clamped and unclamped Raw projections; not an uncertainty interval.",
+      "data_type": "float64",
+      "cells": 194768,
+      "minimum": 0.0,
+      "maximum": 0.226719,
+      "sha256": "2a93836010e023ab2f21c9853c0e8909810d50784d8908d7bf05659373581f87",
+      "source_ascii_sha256": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+      "all_cell_values_identical_to_native_ascii": true
+    },
+    {
+      "file": "subadult_mess.tif",
+      "role": "map_mess",
+      "meaning": "Multivariate environmental similarity surface; negative values indicate at least one predictor outside its training range.",
+      "data_type": "float64",
+      "cells": 194768,
+      "minimum": -109.666,
+      "maximum": 75.0,
+      "sha256": "48870dd07a00604a7304bed8bf59cacb8a124de601b5c2afa12f42ce4038b005",
+      "source_ascii_sha256": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+      "all_cell_values_identical_to_native_ascii": true
+    },
+    {
+      "file": "subadult_mess_limiting.tif",
+      "role": "map_mess_limiting",
+      "meaning": "Most dissimilar predictor outside the training range; codes 0–8; code 9 means no predictor outside its training range.",
+      "data_type": "int16",
+      "cells": 194768,
+      "minimum": 0.0,
+      "maximum": 9.0,
+      "sha256": "6ad6cc39ceac42dac7dd9c33dc5624a074578be80d971dc0121858a93c527fd2",
+      "source_ascii_sha256": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a",
+      "all_cell_values_identical_to_native_ascii": true
+    }
+  ],
+  "limiting_variable_legend": "limiting_variable_legend.csv",
+  "limiting_code_9_cells": 121199,
+  "negative_mess_cells": 73569
+}

@@ -1,0 +1,12 @@
+Figure 1. Location of the Csokorgasse burial ground within Vienna and the southeastern Upper Danube River Basin.
+
+Figure 2. The Late Avar model units at Vienna-Csokorgasse.
+
+Figure 3. Spatial predictor rasters used for projection. Panels (a–h) show Euclidean distance to the nearest representative point in the indicated Late Avar source group; panel (i) shows local IDW grave depth.
+
+Figure 4. Raw projection of the clipped Maxent model: higher values around a grave indicate that its surroundings more closely match the predictor combinations.
+
+Figure 5. Training diagnostics for the final Maxent model: (a) training omission and the fraction of background predicted as functions of the cumulative threshold; (b) ROC curve for the same 56 targets and 136-unit availability background (training AUC 0.5934).
+
+Figure 6. Conditional response curves of the retained Maxent model: (A) distance to weapon-associated graves, (B) local IDW depth and (C) distance to graves containing biologically female individuals.
+

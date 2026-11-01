@@ -1,0 +1,10 @@
+Predictor variable,Categorical,Sample average
+distance_adult,false,3.310626600503576
+distance_female,false,3.902684469938528
+distance_male,false,3.8621205306611484
+distance_other_late_grave,false,2.879054224244212
+distance_sarcophagus,false,4.105378502158178
+distance_status_higher,false,4.101025661199732
+distance_status_lower,false,3.4295534107791963
+distance_weapons,false,6.939335902944902
+local_depth_idw,false,0.7629211665093277

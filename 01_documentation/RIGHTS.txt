@@ -1,0 +1,47 @@
+LICENCES AND ATTRIBUTION
+Selected by Dominik Hagmann on 26 October 2026.
+
+DATA, RESULTS, FIGURES AND DOCUMENTATION — CC BY 4.0
+Copyright (c) 2026 Dominik Hagmann for his contributions.
+The author-created data, predictor and output rasters, model results,
+figure contributions and package documentation are licensed under the
+Creative Commons Attribution 4.0 International licence (CC-BY-4.0),
+except for the software, fonts and third-party material identified below.
+Full terms: 01_documentation/LICENSE_CC_BY_4.0.txt
+Canonical licence: https://creativecommons.org/licenses/by/4.0/
+
+PYTHON SCRIPTS — MIT
+Copyright (c) 2026 Dominik Hagmann.
+The MIT licence applies to all five supplied Python scripts:
+- 08_scripts/reproduce.py
+- 08_scripts/verify_package.py
+- 08_scripts/export_geotiffs.py
+- 07_figures/compose_figure5.py
+- 07_figures/compose_figure6.py
+Full terms: 01_documentation/LICENSE_MIT.txt
+
+THIRD-PARTY MATERIAL
+Roboto fonts remain under SIL Open Font License 1.1; see
+07_figures/01_fonts/OFL.txt. Their copyright notice is retained there.
+Third-party contributions embedded in the rendered figures retain their
+existing rights and source-specific licence terms. The package licence
+applies to the author's contributions and does not relicense those sources.
+Figure 1 is adapted from Kirchengast, Bühler, and Hagmann (2026, fig. 1),
+under CC BY 4.0. Retain the source credits in the graphics and
+07_figures/manifest.json, including those for Museen der Stadt Wien –
+Stadtarchäologie, VIENNAVARS, City of Vienna/basemap.at, the Federal Office
+of Metrology and Surveying, Copernicus and Natural Earth, where applicable.
+Maxent and external Python dependencies are not redistributed; their own
+licences apply separately.
+
+ATTRIBUTION
+Credit Dominik Hagmann, the package title and its repository record when
+available. Include the relevant licence link, indicate modifications,
+and retain the supplied source credits and copyright notices.
+
+PACKAGE SCOPE
+Analytical tables use technical unit IDs. The package includes 56 target
+coordinates and georeferenced rasters. Rendered maps contain grave outlines,
+point symbols and basemaps; Figure 2 metadata identifies grave 572.
+Raw source records, source vector geometries, non-target point-coordinate
+tables, separate basemap datasets and QGIS projects are excluded.

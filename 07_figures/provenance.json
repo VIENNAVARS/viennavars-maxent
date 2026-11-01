@@ -1,0 +1,55 @@
+{
+  "method": "Direct, unmodified original Maxent plot-area crops; only outside typography is composed in Roboto.",
+  "font": "Roboto Regular/Bold",
+  "canvas_base_pixels": [
+    700,
+    925
+  ],
+  "png_scale": 4,
+  "plot_redrawing": false,
+  "model_execution": false,
+  "panels": [
+    {
+      "panel": "a",
+      "original": "05_results/01_plots/late_subadult_omission.png",
+      "source_sha256": "e34469a84b61e84250fc3ed907ba23fa9a9c69b8abb68d0aacde92e0537e0b82",
+      "crop_bbox_exclusive": [
+        38,
+        30,
+        490,
+        417
+      ],
+      "crop_size": [
+        452,
+        387
+      ],
+      "crop_rgb_sha256": "88329d28687763a3c2d6c8912135ff5e4e111f6704717e154dc9c39874ac870c",
+      "png_offset": [
+        152,
+        120
+      ],
+      "all_source_pixels_preserved": true
+    },
+    {
+      "panel": "b",
+      "original": "05_results/01_plots/late_subadult_roc.png",
+      "source_sha256": "6669339bfcb3e841ccf58082a4c05e26c8a96cf731440f0444c3e745cb437f7a",
+      "crop_bbox_exclusive": [
+        38,
+        30,
+        497,
+        417
+      ],
+      "crop_size": [
+        459,
+        387
+      ],
+      "crop_rgb_sha256": "392bfc6455504c43fe6e675dff380b1b57f540ac2fe168dd4ced5414d3995d83",
+      "png_offset": [
+        152,
+        2020
+      ],
+      "all_source_pixels_preserved": true
+    }
+  ]
+}

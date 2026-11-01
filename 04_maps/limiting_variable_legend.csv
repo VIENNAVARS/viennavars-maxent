@@ -1,0 +1,11 @@
+value,meaning,cell_count
+0,distance_adult,23341
+1,distance_female,3948
+2,distance_male,6229
+3,distance_other_late_grave,1841
+4,distance_sarcophagus,69
+5,distance_status_higher,1914
+6,distance_status_lower,4313
+7,distance_weapons,26780
+8,local_depth_idw,5134
+9,no_predictor_outside_training_range,121199

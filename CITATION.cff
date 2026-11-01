@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use these supplemental materials, please cite this version."
+type: dataset
+title: "Supplemental Materials: AI = Archaeological Intelligence? Evaluating Machine Learning-Based Post-Diction at the Avar-Period Csokorgasse Cemetery in Vienna, Austria"
+version: 1.0.0
+date-released: 2026-11-01
+authors:
+  - family-names: Hagmann
+    given-names: Dominik
+    orcid: "https://orcid.org/0000-0002-4481-6234"
+repository-code: "https://github.com/VIENNAVARS/viennavars-maxent"
+url: "https://github.com/VIENNAVARS/viennavars-maxent/releases/tag/v1.0.0"
+license:
+  - CC-BY-4.0
+  - MIT
+  - OFL-1.1
+keywords:
+  - funerary archaeology
+  - Avar period
+  - Vienna-Csokorgasse
+  - Maxent
+  - GIS
+  - VIENNAVARS

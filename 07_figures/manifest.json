@@ -1,0 +1,105 @@
+{
+  "manuscript_sha256": "74b6ab3d28a85184d1b43a8c0020c9a182d198b6822ece47e659426d77fab87a",
+  "figure_count": 6,
+  "figures": [
+    {
+      "number": 1,
+      "png": "Figure_01_Csokorgasse_location.png",
+      "pdf": "Figure_01_Csokorgasse_location.pdf",
+      "png_sha256": "9a6bc317c2fb606e2a35f2c2288aba2273c600c467dce743fa9c040f751a2b0b",
+      "pdf_sha256": "1d6febadd21b60623f58c630a20b04ff2ee0720281f87555ca6480a3820f6ce2",
+      "png_pixels": [
+        3840,
+        2160
+      ],
+      "source_attribution_and_description": "Figure 1. Location of the Csokorgasse burial ground within Vienna and the southeastern Upper Danube River Basin. Adapted from Kirchengast, Bühler, and Hagmann (2026, fig. 1), under CC BY 4.0. Cartography: Dominik Hagmann (2026). Original data: Federal Office of Metrology and Surveying; City of Vienna (accessed 15 March 2026); Copernicus; Natural Earth.",
+      "source_export": "exports/Figure_01_Csokorgasse_location.png"
+    },
+    {
+      "number": 2,
+      "png": "Figure_02_Late_Avar_grave_units.png",
+      "pdf": "Figure_02_Late_Avar_grave_units.pdf",
+      "png_sha256": "91da4180f21239d98a13d84c024992ef15535b52a1263ece50416987fda4c877",
+      "pdf_sha256": "cf86b05589cc57a49d043883d17aa4a98b51da671c8cc4379792f62fabfde711",
+      "png_pixels": [
+        3732,
+        2173
+      ],
+      "source_attribution_and_description": "Figure 2. The 136 Late Avar model units at Vienna-Csokorgasse: 56 subadult targets and 80 other units; the isolated northeastern target is grave 572. The grave plan was redrawn from the QGIS source of Kirchengast, Bühler, and Hagmann (2026, fig. 2); reconstructed contours are not separately distinguished in that source. The pale background marks the approximate mapped extent of two documented sectors. The grave plan provides spatial context beyond the analytical sample. Basemap: City of Vienna/basemap.at; archaeological data: VIENNAVARS and Museen der Stadt Wien – Stadtarchäologie. EPSG:31256; grid north is up.",
+      "source_export": "exports/Figure_02_Late_Avar_grave_units.png"
+    },
+    {
+      "number": 3,
+      "png": "Figure_03_Nine_spatial_predictors.png",
+      "pdf": "Figure_03_Nine_spatial_predictors.pdf",
+      "png_sha256": "4d68b8845e7960289b78c8ff205542552afd386393892d075c603fc0868ed70a",
+      "pdf_sha256": "8890d138971532ec67a8fcf417dedb93a9866dde6ee7958c3042756fff59defb",
+      "png_pixels": [
+        3732,
+        4677
+      ],
+      "source_attribution_and_description": "Figure 3. The nine spatial predictor rasters used for projection, shown separately at 0.25-m resolution within the two mapped sectors of Figure 2. Panels (a–h) show Euclidean distance to the nearest representative point in the indicated Late Avar source group on a common 0–50 m scale; panel (i) shows local IDW grave depth on a separate 0–2 m scale. These grids use the complete fixed source sets and differ from the self-excluded predictor values in the model-fitting SWD tables. Only the display is clipped. Basemap: City of Vienna/basemap.at. EPSG:31256; grid north is up.",
+      "source_export": "exports/Figure_03_Nine_spatial_predictors.png"
+    },
+    {
+      "number": 4,
+      "png": "Figure_04_Maxent_relative_Raw_scores.png",
+      "pdf": "Figure_04_Maxent_relative_Raw_scores.pdf",
+      "png_sha256": "b7a4ee70a8652a3cf507292c958208d57662b5d90ff37f6ca86189a857f6f4a7",
+      "pdf_sha256": "9a74d4b489b831df0d22aedb25dd0ce9643179c68df0f8c7188d25db0643e6fc",
+      "png_pixels": [
+        2598,
+        4015
+      ],
+      "source_attribution_and_description": "Figure 4. Raw projection of the final LQ/RM2 model at 0.25 m, with extrapolation and clamping enabled, displayed within the two mapped sectors of Figure 2. Grave contours and unit symbols follow Figure 2; diamonds additionally identify 11 weapon-associated units, one also a subadult target. Fine dashed grey contours delimit negative-MESS cells, where at least one predictor is outside its training range; the clamped scores remain visible. The colour scale represents Raw relative scores across the displayed range (0.00361745–0.0126339); legend values are rounded. Scores are relative, not occurrence probabilities. Only the display is clipped. Basemap: City of Vienna/basemap.at. EPSG:31256; grid north is up.",
+      "source_export": "exports/Figure_04_Maxent_relative_Raw_scores.png"
+    },
+    {
+      "number": 5,
+      "png": "Figure_05_Maxent_training_omission_and_ROC.png",
+      "pdf": "Figure_05_Maxent_training_omission_and_ROC.pdf",
+      "png_sha256": "7b8723e187dcd007b217a55328f7658cc20c96c18675d4ad749af995cbaff960",
+      "pdf_sha256": "5dd0d03b9653468714a2a7b65ba820c03247b6c454b6446636fe86110948ecc3",
+      "png_pixels": [
+        2800,
+        3700
+      ],
+      "source_attribution_and_description": "Original Maxent omission and ROC plot areas, with Roboto titles, tick labels, axis labels and legends. Original curve pixels preserved."
+    },
+    {
+      "number": 6,
+      "png": "Figure_06_Conditional_predictor_responses.png",
+      "pdf": "Figure_06_Conditional_predictor_responses.pdf",
+      "png_sha256": "a9873c6d50cbff066a88d6690dcf5388d82e3e93b289ff6a9ff17d86b9c6ee1e",
+      "pdf_sha256": "30ac2d3dfa4ffe5329ba7af76b7aca5714d790c14d9991f8698b3872f4bb37a9",
+      "png_pixels": [
+        8448,
+        2120
+      ],
+      "source_attribution_and_description": "Figure 6. Conditional response curves of the retained Maxent model: (A) distance to weapon-associated graves, (B) local IDW depth and (C) distance to graves containing biologically female individuals. Other predictors are held at their means at the 56 presence locations. Original Maxent plot areas are reproduced with Roboto labels. Axis scales differ between panels; flat tails reflect clamping outside the fitted predictor ranges. Only one of the 136 units has a distance greater than 8.42 m to the nearest female-containing unit (35.29 m).",
+      "source_directory": "02_figure6_sources",
+      "composition_script": "compose_figure6.py"
+    }
+  ],
+  "caption_note": "captions.txt contains the manuscript captions; this manifest adds the full source attribution and description for each figure.",
+  "verified_on": "2026-10-26",
+  "gis_source": {
+    "figures": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "project": "CAA2026_Alle_Karten.qgz (QGIS project; not included)",
+    "project_sha256": "55ae5066b18c94c3966e91a7467b0b9c2d138ee27403d80bfecb1ab29e301db7",
+    "exports": "PNG and PDF exported from the QGIS project; source_export paths are relative to the project folder"
+  },
+  "manuscript_figures_byte_identical": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

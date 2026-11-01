@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "package_version": "1.0.0",
+  "verified_on": "2026-10-31",
+  "scope": "Executable replication from supplied prepared inputs, complete parameter selection and nested spatial validation, GUI input equivalence, raster and figure consistency. Source-to-input preparation and manual GUI operation are outside this review.",
+  "ai_agent_assistance": {
+    "workflow": "Replication package prepared and unified as version 1.0.0.",
+    "development": "Initial preparation, model runner and scripting conducted with an AI agent using OpenAI Codex with OpenAI GPT-6 Astra.",
+    "verification_and_audit": "Independent execution, package integrity, raster comparison and reproducibility audit conducted with Google Gemini 4 Argon, Claude Opus 5.5 and Gemini 3.8 Flash via Google Antigravity.",
+    "human_oversight": "All inputs, model parameters, command options, statistical outputs and manuscript texts were reviewed and approved by the author."
+  },
+  "software": {
+    "python": "3.12.12",
+    "java": "1.8.0_501",
+    "maxent": "3.4.4",
+    "maxent_jar_sha256": "4c856e55412f70c5597b03cf9aaaf27e0782e0921f937262273b68bdcb8fee5e",
+    "maxent_jar_source": "https://raw.githubusercontent.com/mrmaxent/Maxent/v3.4.4/ArchivedReleases/3.4.4/maxent.jar",
+    "maxent_project_url": "https://biodiversityinformatics.amnh.org/open_source/maxent/"
+  },
+  "model_runner_sha256": "8dc1793ac7e13184971e6e82f08335c41b010182803e6676dfdecf3b64ab0b23",
+  "config_sha256": "6e8bd2e7aaa7bf57d966796d4364df61d9df953dd9db9a4d9718abcb3959beac",
+  "model_replication": {
+    "status": "PASS",
+    "checks": {
+      "decompressed_predictor_grid_sha256": {
+        "distance_adult": "34772565d9e8dc1675c8928526b674b9bc6c94260f8b1613d75768cd3ce0c5d2",
+        "distance_female": "4c718d0722265f5d448c913933577e38e49ba323f83bf163718282ea931168eb",
+        "distance_male": "afbba99c5f1f0150b9c1891bdfc9f46056489352059f9c15cbe26b530f0c459b",
+        "distance_status_higher": "0916408a9c8b36cf21b65a05ee037ef81ca58fe108f95977e622fe862538a407",
+        "distance_status_lower": "8f009aeea3516fa81b0e4c0bccf5c44423ae5ecf437c7838d03c6bad03471fd7",
+        "distance_weapons": "bc0694f3c1fc9aa4cb1ac9bb270fc79d911fcdbca6e8a9cf367d3dfdf268dd19",
+        "distance_sarcophagus": "deebcd4637f33afc17085f44c2434d63cbff2f37f548d546a265bc9f8ed04de0",
+        "local_depth_idw": "c1eab9fe2857e909f23c2db259cf8afc6f5aded522843d00864b7b6061099d48",
+        "distance_other_late_grave": "24f0d9f724a893690ef10fe36969a3f3d875e9545e0bdc9f050cb3abd74068d4"
+      },
+      "coefficients_sha256": "a172f3de199baad00951b3378a9c660ce73ee67eefeba38b2679f091efe32f4f",
+      "maxent_results": {
+        "rows": 1,
+        "fields": 81,
+        "exact_numeric_or_string_match": true
+      },
+      "point_prediction_values_sha256": {
+        "late_subadult_backgroundPredictions.csv": "507ee5a3fd4acb100a0757b892b7fb8ab409aed00827fca2ff278fa6df2e0b53",
+        "late_subadult_samplePredictions.csv": "37b5769dfc03e4b0f9e41e4c72107842c2c1d7fddcc1af90d10a7e7e8e862517"
+      },
+      "response_curve_sha256": {
+        "late_subadult_distance_adult.dat": "8c0b0ea9d94d6cc5cb4efbe29dbcc5b848961435d41f37e4aa0fdebeb44ab306",
+        "late_subadult_distance_adult_only.dat": "02364c4004394f518588df9c809ff8c257b56713a7775ed96e3f4b6a8dd8eb8c",
+        "late_subadult_distance_female.dat": "7fe58bcfd90479b4a72ccaabef52ee9e9a248dd4eeb0b99c315c08703c46d5cd",
+        "late_subadult_distance_female_only.dat": "8fafc7fa8853444be87a7af376b26e38871ce165bac99c0eb82d0c41c0d898e1",
+        "late_subadult_distance_male.dat": "426c85c210116f7e5ab7b09995434172043aeae8c51c922c3b9ee118a5e5e15b",
+        "late_subadult_distance_male_only.dat": "cd43226ca1768fe699ffa8f49f95cb6c5980c0e918a1f4cc6ed0ad1471901060",
+        "late_subadult_distance_other_late_grave.dat": "11f02228e491e35ab17074d3439bf38158f161c96b4f55c0c86c6d009ef2c4c4",
+        "late_subadult_distance_other_late_grave_only.dat": "4350525fd94ce12f19e21e93649680c12d432a4d1ecfd626f56cedb0d3dbfe84",
+        "late_subadult_distance_sarcophagus.dat": "291984d1b1bcf1e3ef4342db01d2dee68a81b3bd23edb6a84a9d87c13f968ec2",
+        "late_subadult_distance_sarcophagus_only.dat": "558b06dfdb863e4a2e1979cd5ea9ff294a3922a550c393a41d37187a86e25b59",
+        "late_subadult_distance_status_higher.dat": "387adf36ab892538fd76994ebafb1fda363d14cd99000439a994a09044429644",
+        "late_subadult_distance_status_higher_only.dat": "b28c18c6402c9fb6b477d5adeb41086d2149bce569731afa28430e43f12103b1",
+        "late_subadult_distance_status_lower.dat": "22cae240c5523190f649ff5862142f2b33e807ec61ca5047180bf606997cb8ea",
+        "late_subadult_distance_status_lower_only.dat": "ef254d416495cedc080b4413daa2bc69f75becd3646da0a05c3d622856200bf7",
+        "late_subadult_distance_weapons.dat": "32402bfc748e227503e8d09fa752f357e75b0648301de3a53a9ba96b8652da42",
+        "late_subadult_distance_weapons_only.dat": "cc28e83997a6bdce2aae748bb71b2e4d0b9f19735dc12d519b28b565c8d1dcd6",
+        "late_subadult_local_depth_idw.dat": "9bd3aa3406c2ebeace5807f364816e37f9ea3c1af562b4cc4056a88b8f1982aa",
+        "late_subadult_local_depth_idw_only.dat": "c8850fdf6c059f5ece593432e993912c94546bda135adc1f08cfd8574906613c"
+      },
+      "native_raw_sha256": "e0ec62c072acdf70390289c7b7098d9f26110aea0e067ffe70a18a54adf018a1",
+      "native_clamping_sha256": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+      "native_mess_sha256": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+      "native_mess_limiting_sha256": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a",
+      "map_raw_sha256": "cd219658747568f3949fb5a13d2a6033ed223e64b8bbeb2409f805d94541cc58",
+      "map_clamping_sha256": "5fd777b20bdc9f1110d6dbbe97fd1dbcae7fd624f765087aa422ca197d17f8c3",
+      "map_mess_sha256": "f99bf4d0361c4a3733b6ca69229e4da98ffb6bc1131722ec2277f0c935833012",
+      "map_mess_limiting_sha256": "8da39f59bd9ae5a6cf906d2000850f6188308763584684fbda63e7fb760f5a9a",
+      "inner_metrics.csv": {
+        "rows": 160,
+        "fields": 10,
+        "exact_numeric_or_string_match": true
+      },
+      "full_data_selection_metrics.csv": {
+        "rows": 40,
+        "fields": 9,
+        "exact_numeric_or_string_match": true
+      },
+      "fold_metrics.csv": {
+        "rows": 5,
+        "fields": 9,
+        "exact_numeric_or_string_match": true
+      },
+      "heldout_predictions.csv": {
+        "rows": 136,
+        "fields": 4,
+        "exact_numeric_or_string_match": true
+      }
+    },
+    "validation_requested": true,
+    "coordinate_policy": "Synthetic row identifiers only; children.csv is not read",
+    "validation": {
+      "unique_model_fits": 120,
+      "nested_directional_evaluations": 160,
+      "full_data_selection_evaluations": 40,
+      "outer_folds": 5,
+      "outer_candidates": {
+        "0": "L_rm1",
+        "1": "LQ_rm5",
+        "2": "LQ_rm5",
+        "3": "LQ_rm5",
+        "4": "LQ_rm5"
+      },
+      "selected_final_candidate": "LQ_rm2",
+      "mean_outer_roc_auc": 0.48822877299067774,
+      "sd_outer_roc_auc": 0.045337101247061105,
+      "mean_outer_average_precision": 0.41637050943926024,
+      "sd_outer_average_precision": 0.13741661475374078,
+      "reuse": "Identical unordered-pair fits serve both inner directions; selected outer fits reuse full-selection fits"
+    }
+  },
+  "gui_inputs": {
+    "samples.csv": {
+      "rows": 56,
+      "identical_header_row_order_species_coordinates_and_predictor_strings": true,
+      "byte_identical": true,
+      "sha256": "0858ef04de079458502f03b4b295d096ff563a88d1cd7895d75890c55e351f91"
+    },
+    "background.csv": {
+      "rows": 136,
+      "identical_header_row_order_species_coordinates_and_predictor_strings": true,
+      "byte_identical": true,
+      "sha256": "7150040999b87dd7278358a37d7a7d8ca71eccb5887f9a6ab08b9d5970988d86"
+    }
+  },
+  "gui_checks": "GUI CSVs byte-identical to fresh runner inputs. Option names and defaults checked against the Maxent 3.4.4 JAR. Disable Advanced > Cache ascii files, as stated in README. GUI itself was not operated in this review.",
+  "rasters": {
+    "predictor_layers": 9,
+    "output_layers": 4,
+    "cells_per_layer": 194768,
+    "cell_size_metres": 0.25,
+    "crs": "EPSG:31256",
+    "all_predictor_values_finite": true,
+    "predictor_source_bytes_and_config_hashes_match": true,
+    "native_ascii_and_geotiff_cell_values_and_geotransforms_exact": true,
+    "automatic_crs_identification_pass": true
+  },
+  "optional_scripts": {
+    "geotiff_export": {
+      "status": "PASS",
+      "exports": 13,
+      "backend": "rasterio",
+      "all_cell_values_and_georeferencing_exact": true
+    },
+    "figure5_composition": {
+      "status": "PASS",
+      "same_png_bytes": true,
+      "descriptive_output_filename": "Figure_05_Maxent_training_omission_and_ROC.png",
+      "pdf_embedded_plot_pixels_exact": true
+    },
+    "figure6_composition": {
+      "status": "PASS",
+      "same_png_bytes": true,
+      "pdf_original_crop_pixels_exact": true,
+      "conditional_response_panels": [
+        "distance_weapons",
+        "local_depth_idw",
+        "distance_female"
+      ],
+      "within_fitted_range_points_per_curve": 417,
+      "native_clamped_source_curves_included": true,
+      "script": "07_figures/compose_figure6.py",
+      "descriptive_output_filename": "Figure_06_Conditional_predictor_responses.png",
+      "pdf_embedded_plot_pixels_exact": true
+    }
+  },
+  "figures": {
+    "count": 6,
+    "manuscript_sha256": "74b6ab3d28a85184d1b43a8c0020c9a182d198b6822ece47e659426d77fab87a",
+    "pdfs": 6,
+    "all_pdf_files_one_page": true,
+    "detailed_source_attribution": "07_figures/manifest.json",
+    "manuscript_figures_byte_identical": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "captions_match_manuscript": true,
+    "gis_source": {
+      "figures": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "project": "CAA2026_Alle_Karten.qgz (QGIS project; not included)",
+      "project_sha256": "55ae5066b18c94c3966e91a7467b0b9c2d138ee27403d80bfecb1ab29e301db7"
+    }
+  },
+  "package_scope": {
+    "raw_records_and_source_geometry_excluded": true,
+    "rendered_map_figures_contain_grave_outlines_point_symbols_and_basemaps": true,
+    "original_identifier_in_figure2_metadata": "grave 572",
+    "release_licence": "CC-BY-4.0 for author-created data, results, figures and documentation; MIT for all five Python scripts; SIL-OFL-1.1 for Roboto fonts; existing terms for third-party material. See 01_documentation/RIGHTS.txt.",
+    "manuscript_in_this_data_archive": false
+  },
+  "scope_limits": [
+    "Reproduction starts from prepared predictor matrices, folds and grids; source-data preparation is not reproduced.",
+    "Figures 1–4 are provided as finished exports; the source GIS projects and construction scripts are outside the package.",
+    "Raw scores are relative, not occurrence probabilities; spatial validation did not demonstrate transferability.",
+    "Maxent JAR and optional GIS/figure dependencies must be obtained separately."
+  ],
+  "licensing": {
+    "selected_by": "Dominik Hagmann",
+    "selected_on": "2026-10-26",
+    "data_results_figures_documentation": "CC-BY-4.0",
+    "python_scripts": "MIT",
+    "fonts": "OFL-1.1",
+    "third_party_material": "Existing source-specific terms and attributions retained",
+    "full_texts": [
+      "01_documentation/LICENSE_CC_BY_4.0.txt",
+      "01_documentation/LICENSE_MIT.txt",
+      "07_figures/01_fonts/OFL.txt"
+    ]
+  },
+  "supplemental_materials_metadata": {
+    "intended_record_type": "Supplemental Materials",
+    "deposit_contents": "Supplemental_Materials.zip",
+    "title_and_abstract_from_manuscript_sha256": "74b6ab3d28a85184d1b43a8c0020c9a182d198b6822ece47e659426d77fab87a",
+    "creator_orcid": "0000-0002-4481-6234"
+  }
+}

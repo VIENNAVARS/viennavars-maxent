@@ -1,0 +1,51 @@
+MODEL REPLICATION
+08_scripts/reproduce.py: Python 3.9+ standard library, Java, Maxent 3.4.4 JAR.
+Checks the JAR SHA-256 before running; see 08_scripts/config.json for the expected hash.
+General Maxent information: https://biodiversityinformatics.amnh.org/open_source/maxent/
+Repository and releases: https://github.com/mrmaxent/Maxent
+Direct download for the tested official v3.4.4 release binary:
+https://raw.githubusercontent.com/mrmaxent/Maxent/v3.4.4/ArchivedReleases/3.4.4/maxent.jar
+Outputs go to a new directory and do not modify this package.
+
+OPTIONAL GEOTIFF EXPORT
+08_scripts/export_geotiffs.py converts reproduced ASCII maps and/or predictor grids
+without resampling. Requires NumPy and either Rasterio or GDAL (osgeo).
+Tested with NumPy 2.5.4 and Rasterio 1.5.2 (Python 3.12).
+See 08_scripts/requirements-gis.txt; a suitable QGIS Python environment is also usable.
+
+  python3 08_scripts/export_geotiffs.py --reproduction /path/to/new_results --output /path/to/new_geotiffs
+  python3 08_scripts/export_geotiffs.py --predictors 03_grids --output /path/to/new_predictor_geotiffs
+
+These commands create new files. The nine .asc layers already load directly
+in Maxent/GIS and do not need conversion. TIFF file hashes may vary with the
+GIS library; cell values and georeferencing are checked exactly.
+
+OPTIONAL FIGURE 5 COMPOSITION
+07_figures/compose_figure5.py: requires Pillow and ReportLab; see
+08_scripts/requirements-figures.txt. Tested with Pillow 13.0.0 and ReportLab 5.1.0.
+Roboto fonts and their licence are in 07_figures/01_fonts/.
+
+  python3 07_figures/compose_figure5.py --sources 05_results/01_plots --output /path/to/new_figure5
+
+This composes the original Maxent plot-area pixels with labels; it does not
+redraw the curves or run a model. Figures 1–4 are supplied as finished PNG/PDF
+exports. Their GIS projects, source geometries and cartographic build scripts
+are outside this reduced prepared-input replication package.
+
+OPTIONAL FIGURE 6 COMPOSITION
+07_figures/compose_figure6.py requires Pillow, ReportLab and pypdf; see
+08_scripts/requirements-figures.txt. Tested with Pillow 13.0.0, ReportLab 5.1.0,
+and pypdf 6.21.4 (Pillow>=9.1.0 is required for Image.Resampling).
+It uses the bundled Roboto fonts.
+
+  python3 07_figures/compose_figure6.py --output /path/to/new_figure6
+
+07_figures/02_figure6_sources/ contains the three original manual-run PNGs
+and numerical response curves used in Figure 6. These preserve the clamped
+tails shown in the figure. Within the fitted ranges, all 417 points per
+curve match 05_results/01_plots/ exactly; outside those ranges the latter
+report curves are zero, whereas the Figure 6 source curves have flat tails.
+The script checks the original plot pixels and the in-range curve equality.
+It composes labels around the original crops; it does not redraw curves or
+refit the model. PNG bytes are reproducible with the checked dependencies;
+PDF metadata may differ, while embedded plot pixels are checked exactly.

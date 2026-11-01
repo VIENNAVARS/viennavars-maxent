@@ -1,0 +1,80 @@
+Supplemental Materials
+Metadata and description.
+
+TITLE
+Supplemental Materials
+
+RESOURCE TYPE
+Supplemental Materials
+
+CREATOR
+Family name: Hagmann
+Given name: Dominik
+ORCID: 0000-0002-4481-6234
+Affiliations (as in the manuscript):
+- Center for Museums Collection Management, University for Continuing Education Krems, Austria
+- Human Evolution and Archaeological Sciences (HEAS), University of Vienna, Austria
+
+RELATED PAPER
+AI = Archaeological Intelligence? Evaluating Machine Learning-Based Post-Diction at the Avar-Period Csokorgasse Cemetery in Vienna, Austria
+
+DESCRIPTION — ABSTRACT OF THE RELATED PAPER
+Spatial modeling can help investigate cemetery organization, but its archaeological value depends on how burial categories and comparison domains are defined. This study applies Maxent to explore whether Late Avar (c. 735 to 800 CE) grave units containing subadult individuals at Vienna-Csokorgasse, Austria, show spatial associations with weapon-associated and higher-status burials. Nine GIS-derived predictors describe proximity to selected burial categories and local grave depth. The model compares 56 subadult-containing units with an availability background comprising all 136 documented Late Avar grave units, including the targets, and projects relative suitability across the cemetery. An AI agent assisted with input preparation, software execution, output checks, and documentation. Distance to weapon-associated graves dominated the retained model, accounting for 65.05% permutation importance, followed by local depth and distance to biologically female-containing units. Shorter weapon distances corresponded to higher relative suitability, whereas higher-status distance contributed no retained information. However, weak training discrimination (AUC 0.5934) limits these patterns to exploratory indications. A manual GUI run using identical prepared inputs and settings produced byte-identical numerical outputs, demonstrating reproducible model execution without independently validating data preparation. The study illustrates how agent-assisted modeling can make spatial hypotheses explicit and guide contextual reassessment, while further comparative analyses are needed to establish Maxent’s suitability for cemetery-scale questions.
+
+DESCRIPTION — ACCOMPANYING DATA AND CODE
+The supplemental materials contain prepared analytical data for
+136 Late Avar grave-pit-phase units, including 56 subadult-containing targets;
+self-excluded predictor matrices and fixed spatial folds; nine predictor
+rasters; four GeoTIFF model outputs; model settings and reference results;
+five Python scripts; and six figures prepared for the manuscript as PNG and PDF.
+The rasters have a cell size of 0.25 m and use EPSG:31256 (MGI / Austria GK East).
+
+Using Maxent 3.4.4, the supplied scripts reproduce the final linear–quadratic
+model with regularisation multiplier 2, parameter selection, nested spatial
+validation, response curves and both documented raster projections. Prepared
+SWD files and instructions support manual use in the Maxent GUI. Reproduction
+starts from the supplied prepared inputs. Raw-data preparation, initial fold
+construction and GIS reconstruction of Figures 1–4 are outside the package.
+Raw scores are relative model values, not occurrence probabilities; spatial
+validation did not demonstrate transferability. Initial package preparation
+was conducted with an AI agent (OpenAI Codex with OpenAI GPT-6 Astra) and
+subsequently verified and audited using Google Gemini 4 Argon, Claude Opus 5.5
+and Gemini 3.8 Flash via Google Antigravity.
+
+LICENCES / RIGHTS
+CC BY 4.0 (CC-BY-4.0): manuscript and author-created data, results, figure
+contributions and documentation.
+MIT: all five author-created Python scripts.
+SIL Open Font License 1.1 (OFL-1.1): bundled Roboto fonts.
+Third-party material retains its existing rights and source-specific licences.
+The complete licence texts and source credits are included in the package.
+
+KEYWORDS AND SUBJECTS
+funerary archaeology
+mortuary archaeology
+Avar period
+Vienna-Csokorgasse
+subadult burials
+Maxent
+archaeological post-diction
+machine learning
+AI agents
+GIS
+spatial cross-validation
+reproducible research
+
+LANGUAGE
+English (eng)
+
+VERSION
+1.0.0
+
+FUNDING
+Project: VIENNAVARS
+Funder: Hochschuljubiläumsfonds der Stadt Wien
+Grant/project number: H-448297/2023
+
+ADDITIONAL DESCRIPTION — CONFERENCE CONTEXT
+This study builds on a presentation at CAA 2026 in Vienna, in session S19,
+“Structuring the World Beyond: Analytical and Computational Approaches
+towards Protohistoric and Early Medieval Funerary Data.”

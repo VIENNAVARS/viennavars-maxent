@@ -1,0 +1,14 @@
+{
+  "native_report_source": "final_fit/model (native Maxent 3.4.4 output of the final LQ/RM2 fit)",
+  "native_report_source_sha256": "a9c924945687de32d2652045977f46e3eeb79e6494522d658f4e4baf4a783f34",
+  "html_adaptations": [
+    "Local filesystem paths replaced with portable labels",
+    "Prediction links point to technical-ID tables without coordinate columns",
+    "ASCII projection link disabled; the projection is reproducible with 08_scripts/reproduce.py",
+    "Scope note distinguishes the native report projection from the manuscript map projection"
+  ],
+  "numeric_predictions_unchanged": true,
+  "native_plot_pngs_unchanged": true,
+  "training_diagnostics": "Not independent or held-out validation",
+  "new_model_fits": 0
+}

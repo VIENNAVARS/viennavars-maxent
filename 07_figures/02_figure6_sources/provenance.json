@@ -1,0 +1,32 @@
+{
+  "source_family": "Maxent_Codex_Runs/manual_test_final/plots",
+  "source_role": "Original conditional-response PNG and DAT files from the matching manual GUI model; not single-variable-only models.",
+  "primary_reference_family": "05_results/01_plots",
+  "comparison_scope": "417 of 501 points per curve lie within the fitted predictor range and match the primary references exactly. Manual-run curves preserve clamped tails outside this range; primary reference files have zero values there.",
+  "files": [
+    {
+      "file": "late_subadult_distance_weapons.png",
+      "sha256": "d657f9fd2d3ce861cbd0d7ed91c192f15ac137dbc58e65c63ea300847336ee1d"
+    },
+    {
+      "file": "late_subadult_distance_weapons.dat",
+      "sha256": "cbc80221f16ccedbfcc5749f1b6e3ac86765a2fdf0b7bb34693bae5089eed542"
+    },
+    {
+      "file": "late_subadult_local_depth_idw.png",
+      "sha256": "cf8ac3a8f8627d69411ef1318a95914d3efcd117289ed6f7fa54300de521a7e9"
+    },
+    {
+      "file": "late_subadult_local_depth_idw.dat",
+      "sha256": "06da2820423dd5fd9859c654ea06df0abf79390ef28397a8414fa9f7a0835f92"
+    },
+    {
+      "file": "late_subadult_distance_female.png",
+      "sha256": "4b57c630a89800e5e79c06654492f9bbf8713f1bf4714ca832231e4df367efb4"
+    },
+    {
+      "file": "late_subadult_distance_female.dat",
+      "sha256": "d8cd79890167e3a90a13dd523fec2a055c3df52ae34cbc174ca15820c3a83a88"
+    }
+  ]
+}
