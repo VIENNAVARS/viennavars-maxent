@@ -3,7 +3,8 @@ ANALYTICAL UNITS AND TABLES
 02_data/units.csv: 136 unique technical unit_id values, target (0/1), fold (0–4).
 Targets are grave-pit-phase units containing at least one recorded subadult,
 not independent individuals. The recorded 17–18-year assignment is included.
-Source categories can overlap. All 136 units form the fitting background;
+The 80 units without a recorded subadult comprise 79 adult-only units and
+one unit with no age assignment. Source categories can overlap. All 136 units form the fitting background;
 held-out non-target units are the comparison class during evaluation.
 
 02_data/children.csv: 56 target units, unit_id/x/y, EPSG:31256, metres. These are

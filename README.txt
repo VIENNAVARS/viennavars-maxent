@@ -6,6 +6,22 @@ in Vienna, Austria”. It covers 136 Late Avar grave-pit-phase units:
 56 subadult-containing targets and 80 other units. All 136 form the
 availability background.
 
+EDITORIAL REVISION 1.0.1 (2026-11-23)
+Version DOI: https://doi.org/10.25365/phaidra.628
+Citation metadata: CITATION.cff
+This editorial revision accompanies the manuscript. It is derived
+from the published version 1.0.0 archived at
+https://doi.org/10.25365/phaidra.1099
+and https://github.com/VIENNAVARS/viennavars-maxent/releases/tag/v1.0.0.
+The source DOI and GitHub tag identify version 1.0.0. The prepared data,
+model inputs, analytical outputs, reference results and reproduction scripts are
+identical to those in that version. The figure
+manifest identifies editorially revised map graphics. The version in the analytical
+configuration identifies the frozen public model package. The dates on native model
+outputs, GUI comparison records and licence declarations refer to the original
+analyses, comparisons and decisions. Verification of this revision is recorded in
+01_documentation/verification.json.
+
 CONTENTS
 01_documentation/   Data dictionary, script guide, metadata and rights.
 02_data/            Prepared predictor matrices, fixed folds and target coordinates.
@@ -80,11 +96,11 @@ construction and GIS composition of Figures 1–4 require excluded source data
 and projects. The rendered figures are supplied. Raw scores are relative,
 not probabilities; spatial validation did not demonstrate transferability.
 Target coordinates, rasters and rendered maps retain spatial information.
-Initial development of this replication package was conducted with an AI agent
+Initial development of the version 1.0.0 replication package was conducted with an AI agent
 (OpenAI Codex with OpenAI GPT-6 Astra) and subsequently audited and verified
 using Google Gemini 4 Argon, Claude Opus 5.5 and Gemini 3.8 Flash via Google
-Antigravity. All outputs, commands and documentation were checked and verified
-by the author.
+Antigravity. The version 1.0.0 documentation records author verification of those outputs,
+commands and documents.
 
 LICENCES
 Author-created data, results, figures and documentation: CC BY 4.0.

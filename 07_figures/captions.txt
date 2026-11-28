@@ -1,12 +1,11 @@
-Figure 1. Location of the Csokorgasse burial ground within Vienna and the southeastern Upper Danube River Basin.
+Figure 1. Location of the Csokorgasse cemetery in Vienna and the southeastern Upper Danube basin. Adapted from Kirchengast, Bühler, and Hagmann (2026, fig. 1), CC BY 4.0.
 
-Figure 2. The Late Avar model units at Vienna-Csokorgasse.
+Figure 2. The 136 Late Avar units at Vienna-Csokorgasse, including 56 units containing subadults and 80 other units. The pale background marks the two mapped sectors. Grave plan redrawn from Kirchengast, Bühler, and Hagmann (2026, fig. 2). Archaeological data from VIENNAVARS and Museen der Stadt Wien – Stadtarchäologie. Basemap from the City of Vienna/basemap.at.
 
-Figure 3. Spatial predictor rasters used for projection. Panels (a–h) show Euclidean distance to the nearest representative point in the indicated Late Avar source group; panel (i) shows local IDW grave depth.
+Figure 3. Spatial predictors used for projection at 0.25 m resolution. Panels (a–h) show distance to the nearest unit in each source group (0–50 m). Panel (i) shows local grave depth estimated by inverse-distance weighting (0–2 m). The maps display the two sectors defined in Figure 2.
 
-Figure 4. Raw projection of the clipped Maxent model: higher values around a grave indicate that its surroundings more closely match the predictor combinations.
+Figure 4. Relative Raw scores of the final Maxent model in the two mapped sectors. Diamonds mark the 11 weapon-associated units. Dashed contours enclose cells where at least one predictor lies outside its training range, including the cells containing all 136 unit centroids. The map shows clamped scores.
 
 Figure 5. Training diagnostics for the final Maxent model: (a) training omission and the fraction of background predicted as functions of the cumulative threshold; (b) ROC curve for the same 56 targets and 136-unit availability background (training AUC 0.5934).
 
-Figure 6. Conditional response curves of the retained Maxent model: (A) distance to weapon-associated graves, (B) local IDW depth and (C) distance to graves containing biologically female individuals.
-
+Figure 6. Conditional responses to (A) distance to weapon-associated graves, (B) local grave depth, and (C) distance to graves containing biologically female individuals. Other predictors are held at their means across the 56 target units. Axis scales differ between panels. The curves come from a separate manual GUI run with extrapolation and clamping enabled. In each panel, all 417 points within the fitted range match the native reference curve. Beyond that range, the plotted curves use clamped values and the native reference files record zeros.

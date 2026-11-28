@@ -1,6 +1,6 @@
 {
-  "source_family": "Maxent_Codex_Runs/manual_test_final/plots",
-  "source_role": "Original conditional-response PNG and DAT files from the matching manual GUI model; not single-variable-only models.",
+  "source_family": "Separate manual GUI run, 23 October 2026",
+  "source_role": "Conditional response curves from the full fitted model, with extrapolation and clamping enabled.",
   "primary_reference_family": "05_results/01_plots",
   "comparison_scope": "417 of 501 points per curve lie within the fitted predictor range and match the primary references exactly. Manual-run curves preserve clamped tails outside this range; primary reference files have zero values there.",
   "files": [
@@ -28,5 +28,16 @@
       "file": "late_subadult_distance_female.dat",
       "sha256": "d8cd79890167e3a90a13dd523fec2a055c3df52ae34cbc174ca15820c3a83a88"
     }
-  ]
+  ],
+  "manual_gui_options": {
+    "extrapolate": true,
+    "doClamp": true
+  },
+  "native_reference_options": {
+    "extrapolate": false,
+    "doClamp": true
+  },
+  "parameter_evidence": "The GUI repeat command retained both Maxent 3.4.4 defaults. The run coefficients match the native reference. All 417 in-range points per curve are identical and the 84 out-of-range points per curve have clamped tails in the displayed figure and zero scores in the native reference.",
+  "source_log_sha256": "52cba9b345d32939dd18c77e0f7f4ad0a50f4441a3951f69b92aef9e601030c1",
+  "coefficients_sha256": "a172f3de199baad00951b3378a9c660ce73ee67eefeba38b2679f091efe32f4f"
 }

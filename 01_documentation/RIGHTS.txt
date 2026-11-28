@@ -35,8 +35,8 @@ Maxent and external Python dependencies are not redistributed; their own
 licences apply separately.
 
 ATTRIBUTION
-Credit Dominik Hagmann, the package title and its repository record when
-available. Include the relevant licence link, indicate modifications,
+Credit Dominik Hagmann, the package title and the version DOI
+(https://doi.org/10.25365/phaidra.628). Include the relevant licence link, indicate modifications,
 and retain the supplied source credits and copyright notices.
 
 PACKAGE SCOPE

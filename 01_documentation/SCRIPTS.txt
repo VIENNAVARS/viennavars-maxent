@@ -41,8 +41,8 @@ It uses the bundled Roboto fonts.
   python3 07_figures/compose_figure6.py --output /path/to/new_figure6
 
 07_figures/02_figure6_sources/ contains the three original manual-run PNGs
-and numerical response curves used in Figure 6. These preserve the clamped
-tails shown in the figure. Within the fitted ranges, all 417 points per
+and numerical response curves used in Figure 6. For this GUI run both extrapolation and clamping were enabled. The native
+comparison used extrapolation disabled and clamping enabled. Within the fitted ranges, all 417 points per
 curve match 05_results/01_plots/ exactly; outside those ranges the latter
 report curves are zero, whereas the Figure 6 source curves have flat tails.
 The script checks the original plot pixels and the in-range curve equality.

@@ -35,9 +35,13 @@ The runner checks the Maxent binary checksum, fits the final linear–quadratic 
 
 ## Version and archival package
 
-Release `v1.0.0` provides the complete `Supplemental_Materials.zip` and its SHA-256 checksum. The release attachment preserves the prepared archival package; the repository adds GitHub documentation and citation metadata. Repository checksums cover the repository distribution.
+Version 1.0.1 updates the location map (Figure 1), the Maxent score map (Figure 4), the figure captions, and the documentation accompanying the manuscript. The analytical data, model outputs, and reproduction workflow are identical to those in version 1.0.0.
 
-Project collection: [VIENNAVARS in PHAIDRA](https://doi.org/10.25365/phaidra.537). This DOI identifies the project collection. The identifier of the individual supplemental-materials record can be added when available.
+- Download the complete archival ZIP and its SHA-256 checksum from the [v1.0.1 release](https://github.com/VIENNAVARS/viennavars-maxent/releases/tag/v1.0.1).
+- Cite the [PHAIDRA deposit for version 1.0.1](https://doi.org/10.25365/phaidra.628).
+- The original version is available in [PHAIDRA](https://doi.org/10.25365/phaidra.1099) and as [GitHub release v1.0.0](https://github.com/VIENNAVARS/viennavars-maxent/releases/tag/v1.0.0).
+
+The repository includes a GitHub README, citation metadata, and a file manifest for the source distribution. The archival ZIP contains its own file manifest. Related collection: [VIENNAVARS in PHAIDRA](https://doi.org/10.25365/phaidra.537).
 
 ## Citation
 

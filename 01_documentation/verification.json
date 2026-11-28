@@ -1,26 +1,82 @@
 {
   "status": "PASS",
-  "package_version": "1.0.0",
-  "verified_on": "2026-10-31",
-  "scope": "Executable replication from supplied prepared inputs, complete parameter selection and nested spatial validation, GUI input equivalence, raster and figure consistency. Source-to-input preparation and manual GUI operation are outside this review.",
-  "ai_agent_assistance": {
-    "workflow": "Replication package prepared and unified as version 1.0.0.",
-    "development": "Initial preparation, model runner and scripting conducted with an AI agent using OpenAI Codex with OpenAI GPT-6 Astra.",
-    "verification_and_audit": "Independent execution, package integrity, raster comparison and reproducibility audit conducted with Google Gemini 4 Argon, Claude Opus 5.5 and Gemini 3.8 Flash via Google Antigravity.",
-    "human_oversight": "All inputs, model parameters, command options, statistical outputs and manuscript texts were reviewed and approved by the author."
+  "package_version": "1.0.1",
+  "version_doi": "https://doi.org/10.25365/phaidra.628",
+  "verified_on": "2026-11-23",
+  "scope": "Submission-package integrity, manuscript metadata, all six embedded figures and supplied PDF counterparts, and comparison of frozen analytical files against the public release.",
+  "public_source": {
+    "version": "1.0.0",
+    "doi": "https://doi.org/10.25365/phaidra.1099",
+    "release": "https://github.com/VIENNAVARS/viennavars-maxent/releases/tag/v1.0.0",
+    "zip_sha256": "49c92093a173c68e6aaac25fb661ef36c803a93147988e9d220978073f0441bc",
+    "historical_verification_sha256": "8fd9d28875d98a46c926cee817a4234c5341e774e28ab48504398b5b59e033d1"
   },
-  "software": {
-    "python": "3.12.12",
-    "java": "1.8.0_501",
-    "maxent": "3.4.4",
+  "manuscript": {
+    "sha256": "83a34eb751d8be9fdc3d1b2797472dccbe107bd28ae7b148ecacd42e18c2d78a",
+    "title": "AI = Archaeological Intelligence? Evaluating Machine Learning-Based Post-Diction at the Avar-Period Csokorgasse Cemetery in Vienna, Austria",
+    "affiliations": [
+      "Center for Museum Collections Management, University for Continuing Education Krems, Austria",
+      "Human Evolution and Archaeological Sciences (HEAS), University of Vienna, Austria"
+    ],
+    "abstract_sha256": "53a3fc0aefa4740aa29d671cd59b9fd52e8e286a9ca2f783a7fe1eb4505a054e",
+    "abstract_matches_manuscript": true,
+    "captions_match_manuscript": true,
+    "included_in_data_archive": false
+  },
+  "figures": {
+    "1": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 5.488
+    },
+    "2": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 4.742
+    },
+    "3": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 4.81
+    },
+    "4": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 1.722
+    },
+    "5": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 4.459
+    },
+    "6": {
+      "png_matches_docx": true,
+      "single_page_pdf": true,
+      "png_pdf_preview_mean_absolute_rgb_difference_0_to_255": 5.366
+    }
+  },
+  "revised_figure_numbers": [
+    1,
+    4
+  ],
+  "frozen_directories_checked_byte_for_byte": [
+    "02_data",
+    "03_grids",
+    "04_maps",
+    "05_results",
+    "06_reference",
+    "08_scripts"
+  ],
+  "figure6_in_range_equal_points_per_curve": 417,
+  "figure6_clamped_outside_range_points_per_curve": 84,
+  "fresh_analytical_reproduction": {
+    "date": "2026-11-23",
+    "maxent_version": "3.4.4",
     "maxent_jar_sha256": "4c856e55412f70c5597b03cf9aaaf27e0782e0921f937262273b68bdcb8fee5e",
-    "maxent_jar_source": "https://raw.githubusercontent.com/mrmaxent/Maxent/v3.4.4/ArchivedReleases/3.4.4/maxent.jar",
-    "maxent_project_url": "https://biodiversityinformatics.amnh.org/open_source/maxent/"
-  },
-  "model_runner_sha256": "8dc1793ac7e13184971e6e82f08335c41b010182803e6676dfdecf3b64ab0b23",
-  "config_sha256": "6e8bd2e7aaa7bf57d966796d4364df61d9df953dd9db9a4d9718abcb3959beac",
-  "model_replication": {
+    "command": "python3 08_scripts/reproduce.py --jar /path/to/maxent.jar --output /path/to/new_results --validation",
+    "scope": "Original analytical payload, checked byte-identical in this editorial package. Final fit, spatial projections, parameter selection, and nested validation were rerun from the fixed analytical inputs.",
     "status": "PASS",
+    "report_sha256": "c0987f362a1221dfafe7c4b01cd788406bcc1f6a3b69d06feb8ce9ca9f001524",
     "checks": {
       "decompressed_predictor_grid_sha256": {
         "distance_adult": "34772565d9e8dc1675c8928526b674b9bc6c94260f8b1613d75768cd3ce0c5d2",
@@ -92,8 +148,6 @@
         "exact_numeric_or_string_match": true
       }
     },
-    "validation_requested": true,
-    "coordinate_policy": "Synthetic row identifiers only; children.csv is not read",
     "validation": {
       "unique_model_fits": 120,
       "nested_directional_evaluations": 160,
@@ -114,117 +168,19 @@
       "reuse": "Identical unordered-pair fits serve both inner directions; selected outer fits reuse full-selection fits"
     }
   },
-  "gui_inputs": {
-    "samples.csv": {
-      "rows": 56,
-      "identical_header_row_order_species_coordinates_and_predictor_strings": true,
-      "byte_identical": true,
-      "sha256": "0858ef04de079458502f03b4b295d096ff563a88d1cd7895d75890c55e351f91"
+  "package_verifier": {
+    "sha256_files": 148,
+    "gui_swd_rows": {
+      "samples": 56,
+      "background": 136
     },
-    "background.csv": {
-      "rows": 136,
-      "identical_header_row_order_species_coordinates_and_predictor_strings": true,
-      "byte_identical": true,
-      "sha256": "7150040999b87dd7278358a37d7a7d8ca71eccb5887f9a6ab08b9d5970988d86"
-    }
-  },
-  "gui_checks": "GUI CSVs byte-identical to fresh runner inputs. Option names and defaults checked against the Maxent 3.4.4 JAR. Disable Advanced > Cache ascii files, as stated in README. GUI itself was not operated in this review.",
-  "rasters": {
-    "predictor_layers": 9,
-    "output_layers": 4,
-    "cells_per_layer": 194768,
-    "cell_size_metres": 0.25,
-    "crs": "EPSG:31256",
-    "all_predictor_values_finite": true,
-    "predictor_source_bytes_and_config_hashes_match": true,
-    "native_ascii_and_geotiff_cell_values_and_geotransforms_exact": true,
-    "automatic_crs_identification_pass": true
-  },
-  "optional_scripts": {
-    "geotiff_export": {
-      "status": "PASS",
-      "exports": 13,
-      "backend": "rasterio",
-      "all_cell_values_and_georeferencing_exact": true
-    },
-    "figure5_composition": {
-      "status": "PASS",
-      "same_png_bytes": true,
-      "descriptive_output_filename": "Figure_05_Maxent_training_omission_and_ROC.png",
-      "pdf_embedded_plot_pixels_exact": true
-    },
-    "figure6_composition": {
-      "status": "PASS",
-      "same_png_bytes": true,
-      "pdf_original_crop_pixels_exact": true,
-      "conditional_response_panels": [
-        "distance_weapons",
-        "local_depth_idw",
-        "distance_female"
-      ],
-      "within_fitted_range_points_per_curve": 417,
-      "native_clamped_source_curves_included": true,
-      "script": "07_figures/compose_figure6.py",
-      "descriptive_output_filename": "Figure_06_Conditional_predictor_responses.png",
-      "pdf_embedded_plot_pixels_exact": true
-    }
-  },
-  "figures": {
-    "count": 6,
-    "manuscript_sha256": "74b6ab3d28a85184d1b43a8c0020c9a182d198b6822ece47e659426d77fab87a",
-    "pdfs": 6,
-    "all_pdf_files_one_page": true,
-    "detailed_source_attribution": "07_figures/manifest.json",
-    "manuscript_figures_byte_identical": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6
-    ],
-    "captions_match_manuscript": true,
-    "gis_source": {
-      "figures": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "project": "CAA2026_Alle_Karten.qgz (QGIS project; not included)",
-      "project_sha256": "55ae5066b18c94c3966e91a7467b0b9c2d138ee27403d80bfecb1ab29e301db7"
-    }
-  },
-  "package_scope": {
-    "raw_records_and_source_geometry_excluded": true,
-    "rendered_map_figures_contain_grave_outlines_point_symbols_and_basemaps": true,
-    "original_identifier_in_figure2_metadata": "grave 572",
-    "release_licence": "CC-BY-4.0 for author-created data, results, figures and documentation; MIT for all five Python scripts; SIL-OFL-1.1 for Roboto fonts; existing terms for third-party material. See 01_documentation/RIGHTS.txt.",
-    "manuscript_in_this_data_archive": false
-  },
-  "scope_limits": [
-    "Reproduction starts from prepared predictor matrices, folds and grids; source-data preparation is not reproduced.",
-    "Figures 1–4 are provided as finished exports; the source GIS projects and construction scripts are outside the package.",
-    "Raw scores are relative, not occurrence probabilities; spatial validation did not demonstrate transferability.",
-    "Maxent JAR and optional GIS/figure dependencies must be obtained separately."
-  ],
-  "licensing": {
-    "selected_by": "Dominik Hagmann",
-    "selected_on": "2026-10-26",
-    "data_results_figures_documentation": "CC-BY-4.0",
-    "python_scripts": "MIT",
-    "fonts": "OFL-1.1",
-    "third_party_material": "Existing source-specific terms and attributions retained",
-    "full_texts": [
-      "01_documentation/LICENSE_CC_BY_4.0.txt",
-      "01_documentation/LICENSE_MIT.txt",
-      "07_figures/01_fonts/OFL.txt"
-    ]
-  },
-  "supplemental_materials_metadata": {
-    "intended_record_type": "Supplemental Materials",
-    "deposit_contents": "Supplemental_Materials.zip",
-    "title_and_abstract_from_manuscript_sha256": "74b6ab3d28a85184d1b43a8c0020c9a182d198b6822ece47e659426d77fab87a",
-    "creator_orcid": "0000-0002-4481-6234"
+    "units": 136,
+    "targets": 56,
+    "predictor_contexts": 16,
+    "predictor_rows": 2176,
+    "predictor_grids": 9,
+    "manuscript_figures": 6,
+    "local_html_links": 52,
+    "python_scripts": 5
   }
 }
